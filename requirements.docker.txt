@@ -1,0 +1,39 @@
+# ─── Core Framework ───────────────────────────────────────────────────────────
+streamlit==1.55.0
+
+# ─── LLM / Agent Framework ───────────────────────────────────────────────────
+langchain==1.2.10
+langchain-groq==1.1.2
+langchain-community==0.4.1
+langchain-google-genai==4.2.1
+langgraph==1.0.8
+groq==0.37.1
+
+# ─── Database / Storage ──────────────────────────────────────────────────────
+supabase==2.27.2
+pinecone==7.0.1
+cloudinary==1.44.1
+
+# ─── Embeddings ───────────────────────────────────────────────────────────────
+sentence_transformers==5.2.3
+
+# ─── OCR & PDF ────────────────────────────────────────────────────────────────
+easyocr==1.7.2
+pdfplumber==0.11.9
+pymupdf==1.27.1
+
+# ─── Speech (API-only in cloud) ──────────────────────────────────────────────
+faster_whisper==1.2.1
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+requests==2.32.5
+python-dotenv==1.2.2
+bcrypt==5.0.0
+duckduckgo-search==8.1.1
+ddgs==9.10.0
+deep-translator==1.11.4
+
+# NOTE: pyaudio and pyreadline3 are removed — they are not needed in
+#       a headless Linux container (pyaudio needs PortAudio system lib
+#       and pyreadline3 is Windows-only).
+# NOTE: fastapi is removed — this app is Streamlit-only.
