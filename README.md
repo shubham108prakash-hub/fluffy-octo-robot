@@ -596,12 +596,7 @@ The following features are planned but **not yet implemented**:
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
 <p align="center">
   <b>Built with ❤️ by <a href="https://github.com/shubham108prakash-hub">Shubham Prakash</a></b>
 </p>
+
